@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/ai_employee_watchers/__init__.py
+src/ai_employee_watchers/base_watcher.py
+src/ai_employee_watchers/filesystem_watcher.py
+src/ai_employee_watchers.egg-info/PKG-INFO
+src/ai_employee_watchers.egg-info/SOURCES.txt
+src/ai_employee_watchers.egg-info/dependency_links.txt
+src/ai_employee_watchers.egg-info/requires.txt
+src/ai_employee_watchers.egg-info/top_level.txt
